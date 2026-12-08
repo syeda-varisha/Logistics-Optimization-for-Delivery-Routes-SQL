@@ -7,7 +7,7 @@ The analysis uses SQL queries to identify operational bottlenecks and highlight 
 
 ## Dashboard Preview
 
-![Logistics Performance Dashboard](./visuals/logistics_dashboard.png)
+![Logistics Performance Dashboard](./visuals/fedex_logistics_dashboard.png)
 
 ## Tools & Technologies
 - MySQL
