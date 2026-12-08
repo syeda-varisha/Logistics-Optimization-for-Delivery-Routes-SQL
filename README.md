@@ -80,7 +80,7 @@ The analysis uses SQL queries to identify operational bottlenecks and highlight 
 ## Project Files
 
 - `Fedex SQL project.pptx` – SQL analysis and query documentation.
-- `visuals/logistics_dashboard.png` – Consolidated logistics performance dashboard.
+- `visuals/fedex_logistics_dashboard.png` – Consolidated logistics performance dashboard.
 
 ## Data Disclaimer
 The dataset used in this project was obtained from a publicly available platform. All data rights and ownership belong to their respective original owners. This project is created solely for educational and portfolio purposes, and I do not claim ownership of the dataset.
